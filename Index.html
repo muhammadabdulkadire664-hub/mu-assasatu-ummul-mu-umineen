@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mu'assasatu Ummul Mu'umineen</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* HEADER */
+header{
+    background:#2c3e50;
+    color:white;
+    padding:15px 0;
+    border-bottom:4px solid maroon;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.branding{
+    display:flex;
+    align-items:center;
+}
+
+.branding img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.branding h1 span{
+    color:maroon;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:maroon;
+}
+
+/* HERO SECTION */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+               url('https://images.unsplash.com/photo-1523240795612-9a054b0db644');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:600px;
+    margin:auto;
+}
+
+.language-switch{
+    margin-top:20px;
+}
+
+.language-switch button{
+    padding:8px 15px;
+    margin:5px;
+    border:none;
+    background:maroon;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.language-switch button:hover{
+    background:#8b0000;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+body[dir="rtl"]{
+    text-align:right;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+    <div class="branding">
+        <img src="logo.png">
+        <h1>Mu'assasatu <span>Ummul Mu'umineen</span></h1>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Quiz Centre</a>
+        <a href="#">Announcement</a>
+    </nav>
+</div>
+</header>
+
+<section class="hero">
+<div>
+    <h2 id="welcome-text">Welcome to Mu'assasatu Ummul Mu'umineen</h2>
+    <p id="home-description">
+        مدرسة عائشة بنت أبي بكر رضي الله عنها<br><br>
+        A Centre of Excellence in Islamic and Modern Education
+    </p>
+
+    <div class="language-switch">
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('ha')">Hausa</button>
+        <button onclick="setLanguage('ar')">Arabic</button>
+    </div>
+</div>
+</section>
+
+<footer>
+© 2026 Mu'assasatu Ummul Mu'umineen. All Rights Reserved.
+</footer>
+
+<script>
+function setLanguage(lang){
+
+    const welcome = document.getElementById("welcome-text");
+    const desc = document.getElementById("home-description");
+
+    if(lang==="en"){
+        welcome.innerText="Welcome to Mu'assasatu Ummul Mu'umineen";
+        desc.innerText="A Centre of Excellence in Islamic and Modern Education";
+        document.body.dir="ltr";
+    }
+
+    if(lang==="ha"){
+        welcome.innerText="Barka da zuwa Mu'assasatu Ummul Mu'umineen";
+        desc.innerText="Cibiyar ilimi ta Musulunci da na zamani.";
+        document.body.dir="ltr";
+    }
+
+    if(lang==="
